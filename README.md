@@ -1,6 +1,6 @@
 👋 Hi, I'm Kasahun Bekele
 
-💻 Junior Full Stack Developer | 🌍 Addis Ababa, Ethiopia
+💻 Junior Full Stack Developer | Junior Network Engineer 🌍 Addis Ababa, Ethiopia
 
 🎓 Backend-Focused Developer | 🐍 Python & Flask | ⚡ Node.js & Express | 📚 Continuous Learner
 
